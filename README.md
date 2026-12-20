@@ -26,6 +26,7 @@ I'm a business and operations analyst based in Grays, Essex, with experience acr
 AI, data and software — building small web projects to sharpen my technical skills alongside my analysis background.
 
 - 🌍 [GlobeTrotter Travels](https://globetrotter-travelsindexhtml.vercel.app) — a static travel website built with HTML, Tailwind CSS and Font Awesome, deployed on Vercel. Source: [globetrotter-travels.index.html](https://github.com/abusbobo-droid/globetrotter-travels.index.html)
+- 📊 [Power BI Projects](https://github.com/abusbobo-droid/power-bi-projects) — 18 Power BI dashboard projects covering transport, supply chain, sales, marketing, insurance, hospitality, finance and health data.
 
 ## Tools
 
