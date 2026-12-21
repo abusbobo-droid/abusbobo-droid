@@ -15,7 +15,7 @@ I'm a business and operations analyst based in Grays, Essex, with experience acr
 
 ## Background
 
-- **DHL** — Resource Planning / Process Analysis / Transport Operative (2021–2026)
+- **DHL** — Resource Planning / Process Analysis / Transport Operative (2022–2026)
 - **Keybase Consults** — Business Analyst for London Borough of Barking & Dagenham and East Thames Group (2014–2019)
 - 🎓 BSc Economics & Statistics · BCS Foundation in Business Analysis (AMBCS)
 - 📜 Certified Supply Chain Specialist · Certified Sales Practitioner
