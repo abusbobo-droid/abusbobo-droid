@@ -28,6 +28,8 @@ AI, data and software — building small web projects to sharpen my technical sk
 - 🌍 [GlobeTrotter Travels](https://globetrotter-travelsindexhtml.vercel.app) — a static travel website built with HTML, Tailwind CSS and Font Awesome, deployed on Vercel. Source: [globetrotter-travels.index.html](https://github.com/abusbobo-droid/globetrotter-travels.index.html)
 - 📊 [Power BI Projects](https://github.com/abusbobo-droid/power-bi-projects) — 18 Power BI dashboard projects covering transport, supply chain, sales, marketing, insurance, hospitality, finance and health data.
 
+- 📈 [Excel Projects](https://github.com/abusbobo-droid/excel-projects) — Excel dashboards: supply-chain KPI analysis with PivotTables and slicers, and Canada sales consolidation with INDEX/MATCH.
+
 ## Tools
 
 Excel · Power BI · Python · MS Visio · SharePoint · Salesforce · MS Dynamics · HTML/CSS
